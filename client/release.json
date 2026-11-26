@@ -1,7 +1,7 @@
 {
-  "version": "1.0.61",
+  "version": "1.0.62",
   "manifestUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/manifest.json",
-  "manifestSha256": "7c75994999123f9292ecd7aaf18b574e6590dd83f99ef3f140f99cb26e27870d",
+  "manifestSha256": "0273662797b14e019a5cfa295e979eaaef65a2baec169785b8d9747376bb4767",
   "manifestSize": 1963154,
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "fullCheckIntervalHours": 168,
@@ -29,8 +29,8 @@
     },
     {
       "path": "MUHATSAN_LAUNCHER.ini",
-      "sha256": "f0810d89f6567b6a3e63eca22e1dc7128b4ea4f0f281307f9cbd54f7c7cc4549",
-      "size": 727,
+      "sha256": "00d1d76251c9998b613647c469faed294e77bfc697de884adb2a15703ea9f086",
+      "size": 726,
       "required": true,
       "critical": true
     },
@@ -64,7 +64,7 @@
     },
     {
       "path": "main.lab",
-      "sha256": "3962551e594d20a79fb92eb0a248fb9af71958c87a87c903287f2b61d4f08848",
+      "sha256": "ad97dc3824963662225ae6b4128018b241c403c79abfd345c96feccf47f2ddee",
       "size": 57,
       "required": true,
       "critical": true
