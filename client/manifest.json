@@ -1,5 +1,5 @@
 {
-  "version": "1.0.63",
+  "version": "1.0.64",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -130,8 +130,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "1987f8520addeecc015260482c92bd0ad9e6b642c17038f8b171256b0a17fb29",
-      "size": 417792,
+      "sha256": "d493beb06c088588b9ef7f9d6e12990b20a4b549ab4eff90372e2c62f93340e7",
+      "size": 416768,
       "required": true,
       "critical": true
     },
@@ -6983,7 +6983,7 @@
     },
     {
       "path": "Data/Item/expensiveitem03b.bmd",
-      "sha256": "09b20a5ac9870f4cd9a43d9bd03f110e8793e61f7bd28cac59c95407b5966b18",
+      "sha256": "7521daf92cc77ab3533cf824a132afab9f96e5aa152833270fd605390580bf4c",
       "size": 35908,
       "required": true,
       "critical": false
@@ -63302,6 +63302,20 @@
       "critical": false,
       "sha256": "e78bbe58f11c747e4ff14844b86b2346b182531e0d4834b08f019729a4384d0a",
       "size": 262166
+    },
+    {
+      "path": "Data/Custom/Reinos/painel-real.hat",
+      "required": true,
+      "critical": false,
+      "sha256": "8790155d4e3c0d1052e52534bd5659b814c5ceeee63fdc34a339d4d80a7e5923",
+      "size": 786440
+    },
+    {
+      "path": "Data/Item/guardarei.ozj",
+      "required": true,
+      "critical": false,
+      "sha256": "8dcbed4d749e4a9423a66c4b9d60c2e7d9309c889f8143565459fa5890f99143",
+      "size": 11108
     }
   ],
   "delete": []
