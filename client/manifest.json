@@ -1,5 +1,5 @@
 {
-  "version": "1.0.64",
+  "version": "1.0.65",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -63314,8 +63314,15 @@
       "path": "Data/Item/guardarei.ozj",
       "required": true,
       "critical": false,
-      "sha256": "8dcbed4d749e4a9423a66c4b9d60c2e7d9309c889f8143565459fa5890f99143",
-      "size": 11108
+      "sha256": "b63325390e4a49c52b1f846631901a2c51713591a082bac8bfe515ec03822850",
+      "size": 11132
+    },
+    {
+      "path": "Data/Item/partCharge2/expensiveitem03bc.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "1b89a8fcd236edeec5942233335b8a7ee2626451401f8bbf5f9e67c1d9a5dbeb",
+      "size": 10938
     }
   ],
   "delete": []
