@@ -1,5 +1,5 @@
 {
-  "version": "1.0.65",
+  "version": "1.0.66",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -130,8 +130,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "d493beb06c088588b9ef7f9d6e12990b20a4b549ab4eff90372e2c62f93340e7",
-      "size": 416768,
+      "sha256": "8e66f6d23044cb9348d67745efeb0857f7c1c32abd308e9f0f1aa179b94917df",
+      "size": 418304,
       "required": true,
       "critical": true
     },
@@ -63323,6 +63323,13 @@
       "critical": false,
       "sha256": "1b89a8fcd236edeec5942233335b8a7ee2626451401f8bbf5f9e67c1d9a5dbeb",
       "size": 10938
+    },
+    {
+      "path": "Data/Custom/Reinos/moeda-cash.hat",
+      "required": true,
+      "critical": false,
+      "sha256": "a2e3c08e8c3ab9424023020f771a4ec37cd2bdfdda12df3d0a3af1c8cdacd771",
+      "size": 16392
     }
   ],
   "delete": []
