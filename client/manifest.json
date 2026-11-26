@@ -1,5 +1,5 @@
 {
-  "version": "1.0.62",
+  "version": "1.0.63",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -11190,7 +11190,7 @@
     },
     {
       "path": "Data/Local/item.bmd",
-      "sha256": "92033dfac0e091a2301ee8489d3f31572e482216e14203526e34ba62c294e7ae",
+      "sha256": "6f5078e322edd882a318d73393b61418f81fced4d7f48715888a883e6034198f",
       "size": 688132,
       "required": true,
       "critical": false
