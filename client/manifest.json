@@ -1,5 +1,5 @@
 {
-  "version": "1.0.70",
+  "version": "1.0.71",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -130,8 +130,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "25285f7070e547b4fd893bf1fd89b2a061d2d310743814eb3c6693e55bdcc444",
-      "size": 444416,
+      "sha256": "2e134e326fda1e7047285760f35c6e80f9a35fa60d6403baeefdfc0875319188",
+      "size": 446464,
       "required": true,
       "critical": true
     },
@@ -63447,6 +63447,13 @@
       "path": "Data/Custom/Combo/voz-break.wav",
       "sha256": "942d7425c129bbb61c9eab5606fb08090b90e18d852f436dca2b98affd330d88",
       "size": 51482,
+      "required": true,
+      "critical": false
+    },
+    {
+      "path": "Data/Custom/Combo/graphics-modes.hat",
+      "sha256": "3de4329a1dbbce2138010cb81e5afad3de44c4679257a974a2a787246220fb08",
+      "size": 65548,
       "required": true,
       "critical": false
     }
