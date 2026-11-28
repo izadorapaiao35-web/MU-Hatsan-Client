@@ -1,5 +1,5 @@
 {
-  "version": "1.0.71",
+  "version": "1.0.72",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -130,8 +130,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "2e134e326fda1e7047285760f35c6e80f9a35fa60d6403baeefdfc0875319188",
-      "size": 446464,
+      "sha256": "dbcb89098ffecdaab0315dc4c233a682e5be4682dc0b2cdadefdfc23468374a2",
+      "size": 445952,
       "required": true,
       "critical": true
     },
@@ -53337,8 +53337,8 @@
     },
     {
       "path": "Data/Sound/eCombo.wav",
-      "sha256": "afb62974a0246ec70aa18318339038ea9bbb688f193f4760cd02546b39328067",
-      "size": 66570,
+      "sha256": "221032fe3f954e62a4f07156c5830bf4754eac1a4429d1725ee72dfd49a952b8",
+      "size": 6644,
       "required": true,
       "critical": false
     },
@@ -63403,50 +63403,50 @@
     },
     {
       "path": "Data/Custom/Combo/voz-03.wav",
-      "sha256": "3778445d110d6f04f15b3b3ff2752711e1174d59152480398ef3544d41830d27",
-      "size": 47822,
+      "sha256": "46533f3e9f293e67516fae35b48b464d17bf506453554094b6bf3be7e5313585",
+      "size": 42288,
       "required": true,
       "critical": false
     },
     {
       "path": "Data/Custom/Combo/voz-05.wav",
-      "sha256": "d1fef2c04f2455e1a6094f6b95eba2009618ad4a688bc0c05a81043aa43d3658",
-      "size": 49792,
+      "sha256": "5952cab8495cb449e6e79a4906d85a155b831bd226e0a4fa30b0fa847cc7db42",
+      "size": 44258,
       "required": true,
       "critical": false
     },
     {
       "path": "Data/Custom/Combo/voz-10.wav",
-      "sha256": "12e394573289bfbc1eb31fdbf4983b0869595b854a2d07b4970f05a42ee18346",
-      "size": 72872,
+      "sha256": "974608caa3cb637d0fd336b7eeaa565096a31caf92e7d4e3166287386e9f742e",
+      "size": 67338,
       "required": true,
       "critical": false
     },
     {
       "path": "Data/Custom/Combo/voz-15.wav",
-      "sha256": "a8a9791702beb091d17dd2f81e7cfb5dcefeef441dd40225f5eb8b688d4a3c4d",
-      "size": 48064,
+      "sha256": "7bdbd87209f7b99ced8150d7ef21ea9b360cd89c40374216366d849460147bbf",
+      "size": 42530,
       "required": true,
       "critical": false
     },
     {
       "path": "Data/Custom/Combo/voz-20.wav",
-      "sha256": "979a68170ce64c1f5498d78a2d2eb723be74342c2d52e19e1f49e08a0d6b080c",
-      "size": 47952,
+      "sha256": "19c3d51b0e9fae0b342cd5bcb798779e4094b277ed1f1c2d82289de2a529202a",
+      "size": 42418,
       "required": true,
       "critical": false
     },
     {
       "path": "Data/Custom/Combo/voz-30.wav",
-      "sha256": "6489857eacc92f5d93fec59acd2fbf5f30e4c37464f63fa5ae224d74674619b5",
-      "size": 44798,
+      "sha256": "61a61d169868ef7172cbb40410b7f19d2c82499887d348b54187959c30366dab",
+      "size": 39264,
       "required": true,
       "critical": false
     },
     {
       "path": "Data/Custom/Combo/voz-break.wav",
-      "sha256": "942d7425c129bbb61c9eab5606fb08090b90e18d852f436dca2b98affd330d88",
-      "size": 51482,
+      "sha256": "fc921532956f1b7c5f46fd71257a4894eacf5c653ad09ba4f6222a6f5d57f4c0",
+      "size": 45948,
       "required": true,
       "critical": false
     },
