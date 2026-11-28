@@ -1,5 +1,5 @@
 {
-  "version": "1.0.67",
+  "version": "1.0.68",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -130,8 +130,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "0c204bd428b0685f25edea8633ab03ba36e216cb3de2199908293b43f8310ed8",
-      "size": 418304,
+      "sha256": "b3bdaaea6351e31be6b311c45ddca54e78f1232d8a69d6e348ced80795291142",
+      "size": 441856,
       "required": true,
       "critical": true
     },
@@ -25875,7 +25875,7 @@
       "critical": false
     },
     {
-      "path": "Data/object34/object01_\u00BF\u00F8\u00BA\u00BB.bmd",
+      "path": "Data/object34/object01_¿øº».bmd",
       "sha256": "4526abbfc781d7a53d2494de9e096b9b88e41291f9cd9809993a0a9dc1a284d2",
       "size": 4389,
       "required": true,
@@ -55905,7 +55905,7 @@
       "critical": false
     },
     {
-      "path": "Data/Sound/s\u00C0\u00FC\u00BB\u00E7\u00B9\u00E6\u00BE\u00EE.wav",
+      "path": "Data/Sound/sÀü»ç¹æ¾î.wav",
       "sha256": "b2fc6aae80f27aae88562f1faea221b18d108a10a339df1cfbe9f21fa73e8bdc",
       "size": 192786,
       "required": true,
@@ -63330,6 +63330,76 @@
       "critical": false,
       "sha256": "a2e3c08e8c3ab9424023020f771a4ec37cd2bdfdda12df3d0a3af1c8cdacd771",
       "size": 16392
+    },
+    {
+      "path": "Data/Custom/Combo/break.wav",
+      "sha256": "2371da74226e843c05af472acee80f0505ddaa7af4bf41845a1b0603a97344e3",
+      "size": 15920,
+      "required": true,
+      "critical": false
+    },
+    {
+      "path": "Data/Custom/Combo/combo-titles.hat",
+      "sha256": "d0d688b40512ebe9e8a3b4f8c2b3c6a7681f664365d3d1693944e8616d912501",
+      "size": 4194316,
+      "required": true,
+      "critical": false
+    },
+    {
+      "path": "Data/Custom/Combo/crit.wav",
+      "sha256": "0fa63d68538068c7fd426fad48b3b2e6f3e9cc3634666f4dc04abd6c7ebe6b00",
+      "size": 12392,
+      "required": true,
+      "critical": false
+    },
+    {
+      "path": "Data/Custom/Combo/energy.hat",
+      "sha256": "c17000a39337f569db36a50b249ab454d2cbc133e532113d53e97adfdd5c1196",
+      "size": 65548,
+      "required": true,
+      "critical": false
+    },
+    {
+      "path": "Data/Custom/Combo/exc.wav",
+      "sha256": "f22a7993bb496b5794c78dc485a3156403f51b275cd6c3ea8e344e6af02ce757",
+      "size": 14156,
+      "required": true,
+      "critical": false
+    },
+    {
+      "path": "Data/Custom/Combo/god.wav",
+      "sha256": "015f775db4fd37adbff0822c05e7d302cb0167044ce4faa1d8629ba3f1046095",
+      "size": 42380,
+      "required": true,
+      "critical": false
+    },
+    {
+      "path": "Data/Custom/Combo/hit.wav",
+      "sha256": "15afcc81d89d4f09e8b3004198aca0c4d8aeeea4ce62f75941cae69f5dd5c269",
+      "size": 9746,
+      "required": true,
+      "critical": false
+    },
+    {
+      "path": "Data/Custom/Combo/legend.wav",
+      "sha256": "470dcace712c26a806791c1d7f8fa5f68ab123f05ea1f0090a1647f9fe612f42",
+      "size": 36206,
+      "required": true,
+      "critical": false
+    },
+    {
+      "path": "Data/Custom/Combo/spirit-dragon.hat",
+      "sha256": "a9b82d3c7fcc45a18cbab40663ac860d8ce21b91b6643629a64a2a88c44012b8",
+      "size": 1048588,
+      "required": true,
+      "critical": false
+    },
+    {
+      "path": "Data/Custom/Combo/tier.wav",
+      "sha256": "55614fa7cd33e11ffb5b1699a17ad15f40f48c1a33d45b6c3c911e6bee3f1a3f",
+      "size": 17684,
+      "required": true,
+      "critical": false
     }
   ],
   "delete": []
