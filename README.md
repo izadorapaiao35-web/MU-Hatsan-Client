@@ -1,4 +1,6 @@
-﻿MU HATSAN LAUNCHER 3.0 BETA
-1. Extraia todos os arquivos em uma pasta NOVA e vazia, separada do cliente oficial.
-2. Abra MUHATSAN_START.exe. O jogo será baixado e validado; JOGAR é liberado após a verificação.
-3. Não use na pasta do Launcher oficial. O beta ainda não tem a arte final nem todos os testes de instalação real.
+﻿MU HATSAN LAUNCHER 3.0.1 BETA
+Extraia o ZIP em uma pasta nova e vazia, separada do cliente oficial.
+Abra MUHATSAN_START.exe. O launcher consulta o GitHub oficial antes de liberar JOGAR, inclusive ao clicar no botao.
+IP atualizado pelo MU Hatsan Atualizador: main.lab, MUHATSAN_LAUNCHER.ini e MainLab.ini no manifesto oficial.
+O status verifica ConnectServer e GameServer. A atualizacao dos jogadores permanece no canal main.
+A arte final e o teste real de entrada no servidor ainda estao pendentes.
