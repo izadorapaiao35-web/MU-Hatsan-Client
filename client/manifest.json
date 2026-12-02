@@ -1,10 +1,10 @@
 {
-  "version": "1.0.82",
+  "version": "1.0.83",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
       "path": "Data/Custom/Reinos/opcoes-roxo.hat",
-      "sha256": "416c5abc9ee92d184fed99961b846d9e3982814695864a625b38189c28835a58",
+      "sha256": "424b7a8e3d545d627833695ec75a8b82219b53a1b81b64ebecdf256f8cff188f",
       "size": 1769480,
       "required": true,
       "critical": false
@@ -137,8 +137,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "4b69ffc13557f8aedc06a2d0b96baaa47afe93b4add8a902649a79178f3d3b8c",
-      "size": 471552,
+      "sha256": "66bd594fad5fe9789a8233389c47620fd547220de955ae23edbeb7ea79c77e4a",
+      "size": 472576,
       "required": true,
       "critical": true
     },
