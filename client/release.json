@@ -1,8 +1,8 @@
 {
-  "version": "1.0.81",
+  "version": "1.0.82",
   "manifestUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/manifest.json",
-  "manifestSha256": "f24aa8fa27dad023c7d3f7be1005f5b168b13662d377231c9ef5460065b18694",
-  "manifestSize": 1966694,
+  "manifestSha256": "11dd34b1e74dcef99e56b8e5237de9c3a000ccc35159329a055a6c01431fa246",
+  "manifestSize": 1966921,
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "fullCheckIntervalHours": 168,
   "criticalFiles": [
@@ -36,8 +36,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "4a21e72224057e9db6748e01a5e6a104f022d0bb3ec0a467fb2db1fc6df2cea4",
-      "size": 466944,
+      "sha256": "4b69ffc13557f8aedc06a2d0b96baaa47afe93b4add8a902649a79178f3d3b8c",
+      "size": 471552,
       "required": true,
       "critical": true
     },
