@@ -1,7 +1,21 @@
 {
-  "version": "1.0.84",
+  "version": "1.0.85",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
+    {
+      "path": "Data/Custom/Reinos/missoes-pergaminho.hat",
+      "sha256": "f94023f716c027edd7307c5059847a9867f8d7a5d2b699ebacecbe891d2f25b0",
+      "size": 884744,
+      "required": true,
+      "critical": false
+    },
+    {
+      "path": "Data/Custom/Reinos/missoes-quadro.hat",
+      "sha256": "d58712716cabe66ea3beb4f38e955c73351c979fac2e9dcfe73d4c8d6574b883",
+      "size": 393224,
+      "required": true,
+      "critical": false
+    },
     {
       "path": "Data/Custom/Reinos/opcoes-roxo.hat",
       "sha256": "424b7a8e3d545d627833695ec75a8b82219b53a1b81b64ebecdf256f8cff188f",
@@ -137,8 +151,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "1509585fa737dba9103b684b4f5c93da5880261297d6897d77eec49f65050c4e",
-      "size": 473600,
+      "sha256": "5d95705ec8dba23c0e920c4cc0826a672238bfea27d7496e72cba1e10176c8aa",
+      "size": 476160,
       "required": true,
       "critical": true
     },
