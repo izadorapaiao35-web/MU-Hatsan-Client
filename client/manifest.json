@@ -1,5 +1,5 @@
 {
-  "version": "1.0.95",
+  "version": "1.0.96",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -158,8 +158,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "0c31312b31a25eaf0ce17d30a0142f271d543b92a83f48370de56f336959781c",
-      "size": 492032,
+      "sha256": "151dd5b04f0be1f94efa85b210d8376ee736aac7cdca1d3829654a39ed21678a",
+      "size": 496640,
       "required": true,
       "critical": true
     },
@@ -204,6 +204,48 @@
       "critical": false,
       "sha256": "32edced67d9630a6eb8db9e972925414705b9ec160110ff9362ffde83cf2e53d",
       "size": 16392
+    },
+    {
+      "path": "Data/Object53/Realm61.bmd",
+      "required": true,
+      "critical": false,
+      "sha256": "fab7fd13394363c716ec6f8e369bd168ca92bcbfc392254eb9e7da327adb3afb",
+      "size": 15375
+    },
+    {
+      "path": "Data/Object53/tile_ston04.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "6ea584334d1a25fdb9b182aa75ae49fcdaf1a8a6820c611eec1f7483ee2d02c1",
+      "size": 25634
+    },
+    {
+      "path": "Data/Object53/tile_ston05.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "3fd9665ad66af717cd67fe09992fc921cfb190b9034cec0f86dc1f9fcc768962",
+      "size": 23490
+    },
+    {
+      "path": "Data/Object53/tile_ston06.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "3ed658c200c572e9c52839a0d2dbe2ade64b1f1e2af19c95dab35416036786d7",
+      "size": 36263
+    },
+    {
+      "path": "Data/Object53/tile_house01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "ef08694ff53044808f62d67f0f9f1f3985a546391c110d1219c5600e9ee14629",
+      "size": 41621
+    },
+    {
+      "path": "Data/Custom/Reinos/casa-placa.hat",
+      "required": true,
+      "critical": false,
+      "sha256": "bee21990d722a830b9f8924e85c38b4990ef6cdb8069ad0254f404cbeb1bb90f",
+      "size": 262152
     },
     {
       "path": "Data/Custom/HatsanDisplay.ini",
@@ -61914,7 +61956,7 @@
       "path": "Data/World53/EncTerrain53.att",
       "required": true,
       "critical": false,
-      "sha256": "f56b7357b5ffafd5561dd7a131f89c3aaacc9c8396828d9525c3dd7b8cdc9208",
+      "sha256": "6efbf15b01405b26a334d7d48b6874893ce852f1e42e61556eadca8d3377759e",
       "size": 65540
     },
     {
@@ -61928,8 +61970,8 @@
       "path": "Data/World53/EncTerrain53.obj",
       "required": true,
       "critical": false,
-      "sha256": "ec488cf1e8ebe49a61258461aeb0895c87a37b4542dc2c8de5dbb0079d56089a",
-      "size": 98914
+      "sha256": "2d6de7f432efff2dda122a320f854815e822fd50267cc0fd3d5763613631ce26",
+      "size": 98674
     },
     {
       "path": "Data/World53/TerrainHeight.OZB",
