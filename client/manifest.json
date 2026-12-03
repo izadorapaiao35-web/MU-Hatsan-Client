@@ -1,5 +1,5 @@
 {
-  "version": "1.0.98",
+  "version": "1.0.99",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -158,8 +158,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "151dd5b04f0be1f94efa85b210d8376ee736aac7cdca1d3829654a39ed21678a",
-      "size": 496640,
+      "sha256": "3c78377f5cff7a325f9f462176ba471a39c5a6e799a9461701ee50c72b5fedda",
+      "size": 498176,
       "required": true,
       "critical": true
     },
@@ -244,7 +244,7 @@
       "path": "Data/Custom/Reinos/casa-placa.hat",
       "required": true,
       "critical": false,
-      "sha256": "bee21990d722a830b9f8924e85c38b4990ef6cdb8069ad0254f404cbeb1bb90f",
+      "sha256": "5a251ca81e40559d4006e864ded23ae96aee3b1349c4a9f232838f9d2d673e6f",
       "size": 262152
     },
     {
@@ -61956,28 +61956,28 @@
       "path": "Data/World53/EncTerrain53.att",
       "required": true,
       "critical": false,
-      "sha256": "6efbf15b01405b26a334d7d48b6874893ce852f1e42e61556eadca8d3377759e",
+      "sha256": "4f2c0d4a43cb3f555c8d4377b04d8eec5b7ad8cb5e46d46ef202a4e6573ca29c",
       "size": 65540
     },
     {
       "path": "Data/World53/EncTerrain53.map",
       "required": true,
       "critical": false,
-      "sha256": "02088bab50cc6b8d62af456c223f1c2301dfe647685e2a3a21b8d00c5347ca0e",
+      "sha256": "beb690c0aada17b15751576446ab10331e15dfb7ba329f1f670d433ddfe754b8",
       "size": 196610
     },
     {
       "path": "Data/World53/EncTerrain53.obj",
       "required": true,
       "critical": false,
-      "sha256": "49be2f0d0216db4888655affc6b11c9b21daaf0ee31df29563dc166cf6a1980d",
-      "size": 98674
+      "sha256": "7e4c1ca78070bc267498862ce9b868cc5359dcf0ae1f143226b91ca72876762f",
+      "size": 101914
     },
     {
       "path": "Data/World53/TerrainHeight.OZB",
       "required": true,
       "critical": false,
-      "sha256": "c6c6d1572e4685594c0d1c46ad90188bbb527950698fe47a2abf15d439c83339",
+      "sha256": "75191a214c64595168714c0597d52c47ed39dd275193c1dceeaec348bc097772",
       "size": 66618
     },
     {
