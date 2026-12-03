@@ -1,5 +1,5 @@
 {
-  "version": "1.0.96",
+  "version": "1.0.97",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -38296,8 +38296,8 @@
       "path": "Data/Object53/Realm121.bmd",
       "required": true,
       "critical": false,
-      "sha256": "75f24d3078b4b11ca7cf9481b182a80aae0d6abe30788b0b401e9490030e3b96",
-      "size": 15348
+      "sha256": "a934a1b55853560b94f497194cf598206754d931006aa8a65b064e095cdc017b",
+      "size": 15375
     },
     {
       "path": "Data/Object53/Realm121.OZT",
@@ -61970,7 +61970,7 @@
       "path": "Data/World53/EncTerrain53.obj",
       "required": true,
       "critical": false,
-      "sha256": "2d6de7f432efff2dda122a320f854815e822fd50267cc0fd3d5763613631ce26",
+      "sha256": "50b7803f1452489633f701ee8d478e842be140324897227e71380fa5017179e3",
       "size": 98674
     },
     {
