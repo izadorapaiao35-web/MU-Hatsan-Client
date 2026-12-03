@@ -1,5 +1,5 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -158,8 +158,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "9ea5aa801398c5b5a8e5bc49c4274cada35680536a5ee8d33c5cbbd77c9d5a54",
-      "size": 499200,
+      "sha256": "33fddc483216e646b5fc96f20ae9eee73def369ad939f23aa82bfacf31e4fd6c",
+      "size": 506880,
       "required": true,
       "critical": true
     },
@@ -11274,7 +11274,7 @@
     },
     {
       "path": "Data/Local/item.bmd",
-      "sha256": "6f5078e322edd882a318d73393b61418f81fced4d7f48715888a883e6034198f",
+      "sha256": "e4451546c3e102032b0fd6055fec4833a629ce810a49eb9d6f8ba34024c49ef9",
       "size": 688132,
       "required": true,
       "critical": false
@@ -25959,7 +25959,7 @@
       "critical": false
     },
     {
-      "path": "Data/object34/object01_\u00BF\u00F8\u00BA\u00BB.bmd",
+      "path": "Data/object34/object01_¿øº».bmd",
       "sha256": "4526abbfc781d7a53d2494de9e096b9b88e41291f9cd9809993a0a9dc1a284d2",
       "size": 4389,
       "required": true,
@@ -55989,7 +55989,7 @@
       "critical": false
     },
     {
-      "path": "Data/Sound/s\u00C0\u00FC\u00BB\u00E7\u00B9\u00E6\u00BE\u00EE.wav",
+      "path": "Data/Sound/sÀü»ç¹æ¾î.wav",
       "sha256": "b2fc6aae80f27aae88562f1faea221b18d108a10a339df1cfbe9f21fa73e8bdc",
       "size": 192786,
       "required": true,
@@ -63498,6 +63498,27 @@
       "size": 262156,
       "required": true,
       "critical": false
+    },
+    {
+      "path": "Data/Item/Jewel90.bmd",
+      "required": true,
+      "critical": false,
+      "sha256": "a77263c623211c3cf69a446c2322695a58e13acd62e55becd1219977cedb1d14",
+      "size": 7412
+    },
+    {
+      "path": "Data/Item/Jewel91.bmd",
+      "required": true,
+      "critical": false,
+      "sha256": "a77263c623211c3cf69a446c2322695a58e13acd62e55becd1219977cedb1d14",
+      "size": 7412
+    },
+    {
+      "path": "Data/Item/Jewel92.bmd",
+      "required": true,
+      "critical": false,
+      "sha256": "a77263c623211c3cf69a446c2322695a58e13acd62e55becd1219977cedb1d14",
+      "size": 7412
     }
   ],
   "delete": []
