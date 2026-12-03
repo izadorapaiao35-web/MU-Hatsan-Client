@@ -1,5 +1,5 @@
 {
-  "version": "1.0.91",
+  "version": "1.0.92",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -158,7 +158,7 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "137dd568143530a37c1c2c05fd770093b2731052026e6031472404f9ec5dcaab",
+      "sha256": "f0e3e038eeb590963b96a0e624fce888f648d2a8534556fefde597bf190a9a36",
       "size": 487936,
       "required": true,
       "critical": true
