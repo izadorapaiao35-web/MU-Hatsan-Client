@@ -1,5 +1,5 @@
 {
-  "version": "1.0.93",
+  "version": "1.0.94",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -158,8 +158,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "07bae688ac1413f50651ed9e610a3f0662721549901705c8cb0e4868e2bb8b02",
-      "size": 487936,
+      "sha256": "0c31312b31a25eaf0ce17d30a0142f271d543b92a83f48370de56f336959781c",
+      "size": 492032,
       "required": true,
       "critical": true
     },
@@ -190,6 +190,20 @@
       "critical": false,
       "sha256": "002eb8fdc5eca36886b4bdfd6dbaf75b546c72a9fe8aa7e47a57e43d982d6442",
       "size": 176444
+    },
+    {
+      "path": "Data/Custom/Despertar/sm-icon.hat",
+      "required": true,
+      "critical": false,
+      "sha256": "bd5decb9240783a69e3e04c9b0804ff30f2982fad3d3fbff247560fb63a5971a",
+      "size": 16392
+    },
+    {
+      "path": "Data/Custom/Despertar/bk-icon.hat",
+      "required": true,
+      "critical": false,
+      "sha256": "32edced67d9630a6eb8db9e972925414705b9ec160110ff9362ffde83cf2e53d",
+      "size": 16392
     },
     {
       "path": "Data/Custom/HatsanDisplay.ini",
@@ -61900,7 +61914,7 @@
       "path": "Data/World53/EncTerrain53.att",
       "required": true,
       "critical": false,
-      "sha256": "8fd217cc33f28cace605ec7e60883cb11e7d7a2f4f8f29f04163a765d530a1a8",
+      "sha256": "f56b7357b5ffafd5561dd7a131f89c3aaacc9c8396828d9525c3dd7b8cdc9208",
       "size": 65540
     },
     {
@@ -61914,8 +61928,8 @@
       "path": "Data/World53/EncTerrain53.obj",
       "required": true,
       "critical": false,
-      "sha256": "1ad53b645eb7b9a5beb8daa4b9ccf0bb40b74e21553cc7d57d43c9f92b7e7a15",
-      "size": 99034
+      "sha256": "ec488cf1e8ebe49a61258461aeb0895c87a37b4542dc2c8de5dbb0079d56089a",
+      "size": 98914
     },
     {
       "path": "Data/World53/TerrainHeight.OZB",
