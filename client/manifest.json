@@ -1,5 +1,5 @@
 {
-  "version": "1.0.97",
+  "version": "1.0.98",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -61970,7 +61970,7 @@
       "path": "Data/World53/EncTerrain53.obj",
       "required": true,
       "critical": false,
-      "sha256": "50b7803f1452489633f701ee8d478e842be140324897227e71380fa5017179e3",
+      "sha256": "49be2f0d0216db4888655affc6b11c9b21daaf0ee31df29563dc166cf6a1980d",
       "size": 98674
     },
     {
