@@ -1,5 +1,5 @@
 {
-  "version": "1.1.1",
+  "version": "1.1.2",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -158,8 +158,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "33fddc483216e646b5fc96f20ae9eee73def369ad939f23aa82bfacf31e4fd6c",
-      "size": 506880,
+      "sha256": "8c9b1ee64818879ffa147a5d5682092797dab9456d7b5a17334a499b29becbfe",
+      "size": 509440,
       "required": true,
       "critical": true
     },
@@ -61956,7 +61956,7 @@
       "path": "Data/World53/EncTerrain53.att",
       "required": true,
       "critical": false,
-      "sha256": "4f2c0d4a43cb3f555c8d4377b04d8eec5b7ad8cb5e46d46ef202a4e6573ca29c",
+      "sha256": "eb5519fbbc7fee75e408978c20f0b4cb27d4d8abf1e92d5355ba1a44d2e72ecd",
       "size": 65540
     },
     {
