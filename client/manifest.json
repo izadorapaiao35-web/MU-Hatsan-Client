@@ -1,5 +1,5 @@
 {
-  "version": "1.2.7",
+  "version": "1.2.8",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -63531,7 +63531,7 @@
       "path": "Data/World57/EncTerrain57.att",
       "required": true,
       "critical": false,
-      "sha256": "68409dec7e2ddebacf4f3702f14ad61f5a1e05897e309d5ae514ac47f57b6afa",
+      "sha256": "a5057050034f79dea66196702bf1ccb1ec58f7d84d8848415ec3d277f20a96f0",
       "size": 65540
     },
     {
@@ -63664,7 +63664,7 @@
       "path": "Data/World58/EncTerrain58.att",
       "required": true,
       "critical": false,
-      "sha256": "5d82659ad83d59bac1279310252a31cec5138482c987ed1cd87d9abf46794cc2",
+      "sha256": "d8601d2a52a810db9728fe69b9968fedf2df992d05fdb066b0f9b0c112dceaf7",
       "size": 65540
     },
     {
@@ -63797,7 +63797,7 @@
       "path": "Data/World59/EncTerrain59.att",
       "required": true,
       "critical": false,
-      "sha256": "2484e29603587262fdf18dd5839618b20e4818253eac2cc8d33efac23e37ffd6",
+      "sha256": "8c940ce21a65f50cca7b7908c1ca2ae53c8d55e5bb1cc6b48475867543cdca34",
       "size": 65540
     },
     {
@@ -63930,7 +63930,7 @@
       "path": "Data/World60/EncTerrain60.att",
       "required": true,
       "critical": false,
-      "sha256": "68d707238b3160fd7683a9b6ba65b7a659d0718c571cd4f48900fce3447c910a",
+      "sha256": "b3c8fde62fd3a12afb04b6dc1a694443adce3be2ce84224f7b012d4c8e170980",
       "size": 65540
     },
     {
