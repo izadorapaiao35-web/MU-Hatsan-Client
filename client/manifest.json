@@ -1,5 +1,5 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -158,8 +158,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "bf4d4a7234acbdb058f248e5e0ff9e00dc59a17c4baabddd39076ec420820ec5",
-      "size": 511488,
+      "sha256": "09d31ea6cd7a8a2210e8fb0a917e415dbdc9ddf234b00fdd22b9d7f35f0dbc66",
+      "size": 515072,
       "required": true,
       "critical": true
     },
@@ -61956,7 +61956,7 @@
       "path": "Data/World53/EncTerrain53.att",
       "required": true,
       "critical": false,
-      "sha256": "eb5519fbbc7fee75e408978c20f0b4cb27d4d8abf1e92d5355ba1a44d2e72ecd",
+      "sha256": "0fe6e7040a9ddc98b2b8f3e81744eb90dda6929f5186ff05b51243f16e731a86",
       "size": 65540
     },
     {
@@ -61970,8 +61970,8 @@
       "path": "Data/World53/EncTerrain53.obj",
       "required": true,
       "critical": false,
-      "sha256": "a9d8b363d4a3eb4643f2679009b697052dc3a53884339ea07f4d6acfd40dd791",
-      "size": 102424
+      "sha256": "95e327e43b97b50976fd616fb13d98140e8a38cfcab5ef944f8fad074285d4b8",
+      "size": 106324
     },
     {
       "path": "Data/World53/TerrainHeight.OZB",
@@ -63519,6 +63519,13 @@
       "critical": false,
       "sha256": "a77263c623211c3cf69a446c2322695a58e13acd62e55becd1219977cedb1d14",
       "size": 7412
+    },
+    {
+      "path": "Data/Object53/Realm149.bmd",
+      "required": true,
+      "critical": false,
+      "sha256": "cdb32810b742f71a48f86da55df337a5ec383d0ead300e45b17c4de178299638",
+      "size": 5076
     }
   ],
   "delete": []
