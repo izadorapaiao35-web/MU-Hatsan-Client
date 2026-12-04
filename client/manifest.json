@@ -1,5 +1,5 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -158,8 +158,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "09d31ea6cd7a8a2210e8fb0a917e415dbdc9ddf234b00fdd22b9d7f35f0dbc66",
-      "size": 515072,
+      "sha256": "110739060245b7412fa72b4f63e7e8dc96fedde6a8c6a8a4ecfb0d1a14e2eef2",
+      "size": 520704,
       "required": true,
       "critical": true
     },
@@ -61970,8 +61970,8 @@
       "path": "Data/World53/EncTerrain53.obj",
       "required": true,
       "critical": false,
-      "sha256": "95e327e43b97b50976fd616fb13d98140e8a38cfcab5ef944f8fad074285d4b8",
-      "size": 106324
+      "sha256": "20475ec09bfd22764fa058d4b9815597c14bfbef2efafe87f7a6e041f515a9f5",
+      "size": 102064
     },
     {
       "path": "Data/World53/TerrainHeight.OZB",
@@ -63526,6 +63526,538 @@
       "critical": false,
       "sha256": "cdb32810b742f71a48f86da55df337a5ec383d0ead300e45b17c4de178299638",
       "size": 5076
+    },
+    {
+      "path": "Data/World57/EncTerrain57.att",
+      "required": true,
+      "critical": false,
+      "sha256": "6e290b604a456cb3b8e25477cda9736025af7f03a96cd8e0e3bc9bed55c0d6e8",
+      "size": 65540
+    },
+    {
+      "path": "Data/World57/EncTerrain57.map",
+      "required": true,
+      "critical": false,
+      "sha256": "84567c2f74720484a8915b414763c430cbdf8c42a2789ed88a7d6808227714ff",
+      "size": 196610
+    },
+    {
+      "path": "Data/World57/EncTerrain57.obj",
+      "required": true,
+      "critical": false,
+      "sha256": "4230493997cb1e507beb1fe02d56e254a0935943280b537f7c5d2ec9e81970bc",
+      "size": 2314
+    },
+    {
+      "path": "Data/World57/TerrainHeight.OZB",
+      "required": true,
+      "critical": false,
+      "sha256": "d8ca3467194e6418487902af1ac7354d94619ecff4fe4ce2702f929c9294ed2c",
+      "size": 66618
+    },
+    {
+      "path": "Data/World57/TerrainLight.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "a5e5421e1425498ec24cdfdc79ebf908a83f248b07a70535f39d3c678540f291",
+      "size": 23423
+    },
+    {
+      "path": "Data/World57/TileGrass01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "900acaeab3f41dc2f80a066e5f4766b978000666580a7e1d64f9596a18cce354",
+      "size": 70432
+    },
+    {
+      "path": "Data/World57/TileGrass02.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "719235fdb374d3cdbadf4798dfe247a0a0d8b8219d299fba421f8efb4ed7b8e4",
+      "size": 31235
+    },
+    {
+      "path": "Data/World57/TileGround01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "0a107a88287e01a9a20b966b8880f480763e43e632f7fe22eeafa296d6401567",
+      "size": 96282
+    },
+    {
+      "path": "Data/World57/TileGround02.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "18f61276af2380278c3bb08e737bf2cfab2f15fa48820870d0163a43a71da609",
+      "size": 17099
+    },
+    {
+      "path": "Data/World57/TileGround03.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "956ff5c656a8ddc3e621b392c77dc3c217c0594ded2422ccad227ae42fdee6d4",
+      "size": 34562
+    },
+    {
+      "path": "Data/World57/TileRock01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "ae88a73e45848110c5383bbbaa7d19c90984d77878fe9358ba7c1e69eb4a10c2",
+      "size": 100444
+    },
+    {
+      "path": "Data/World57/TileRock02.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "738ba36e791f585e1243d455d36b92d603a373c021a47335b928db39fe6ed9a1",
+      "size": 22922
+    },
+    {
+      "path": "Data/World57/TileRock03.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "8e9ad906b817ddb2f335bdbdbeaede68f0da30571924474ac9b14d15b58bc2a3",
+      "size": 48191
+    },
+    {
+      "path": "Data/World57/TileRock04.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "e2a76dbba33b50e83b2a2b7c42b38e378f5806cd25c1807d4bde7656405bc193",
+      "size": 47016
+    },
+    {
+      "path": "Data/World57/TileRock05.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "d77a501b29c1381f1a53e49caa7448ac88faf49ff16a3a10600db113ae2711a6",
+      "size": 36164
+    },
+    {
+      "path": "Data/World57/TileRock06.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "e4f19f1c93267e5c51870c879b359aa7b9590db19cc3cec69a312eadff2f4595",
+      "size": 26660
+    },
+    {
+      "path": "Data/World57/TileRock07.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "1a7ac8badb61b4fd37e32246fa2c5cb72645099e777290162c4635dd2f75ede5",
+      "size": 33070
+    },
+    {
+      "path": "Data/World57/TileWater01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "fbe5beb16a959113dcae9d27cff13788e6e7fc9ff6e612ec923552c19e9aaee8",
+      "size": 63000
+    },
+    {
+      "path": "Data/World57/TileWood01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "ddf73f6c2a6849cfeb5e8b4e0e764e2e5dc01d12f9ec5b8565dd2b640b5ed4db",
+      "size": 50650
+    },
+    {
+      "path": "Data/World58/EncTerrain58.att",
+      "required": true,
+      "critical": false,
+      "sha256": "e1c970b162c362290c28dc9ff0d18143a3a080111fc47fff4eb7feb584c8f690",
+      "size": 65540
+    },
+    {
+      "path": "Data/World58/EncTerrain58.map",
+      "required": true,
+      "critical": false,
+      "sha256": "638d7f217f7070b9cc3e02ad3f00f7fe1b6cfb97549b67bd4eede71d0bdeda9f",
+      "size": 196610
+    },
+    {
+      "path": "Data/World58/EncTerrain58.obj",
+      "required": true,
+      "critical": false,
+      "sha256": "e34010b376905972e304c24666862be032ab0aac35de04df9d4e6ff8a06d4574",
+      "size": 2314
+    },
+    {
+      "path": "Data/World58/TerrainHeight.OZB",
+      "required": true,
+      "critical": false,
+      "sha256": "d8ca3467194e6418487902af1ac7354d94619ecff4fe4ce2702f929c9294ed2c",
+      "size": 66618
+    },
+    {
+      "path": "Data/World58/TerrainLight.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "a5e5421e1425498ec24cdfdc79ebf908a83f248b07a70535f39d3c678540f291",
+      "size": 23423
+    },
+    {
+      "path": "Data/World58/TileGrass01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "900acaeab3f41dc2f80a066e5f4766b978000666580a7e1d64f9596a18cce354",
+      "size": 70432
+    },
+    {
+      "path": "Data/World58/TileGrass02.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "719235fdb374d3cdbadf4798dfe247a0a0d8b8219d299fba421f8efb4ed7b8e4",
+      "size": 31235
+    },
+    {
+      "path": "Data/World58/TileGround01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "0a107a88287e01a9a20b966b8880f480763e43e632f7fe22eeafa296d6401567",
+      "size": 96282
+    },
+    {
+      "path": "Data/World58/TileGround02.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "18f61276af2380278c3bb08e737bf2cfab2f15fa48820870d0163a43a71da609",
+      "size": 17099
+    },
+    {
+      "path": "Data/World58/TileGround03.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "956ff5c656a8ddc3e621b392c77dc3c217c0594ded2422ccad227ae42fdee6d4",
+      "size": 34562
+    },
+    {
+      "path": "Data/World58/TileRock01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "ae88a73e45848110c5383bbbaa7d19c90984d77878fe9358ba7c1e69eb4a10c2",
+      "size": 100444
+    },
+    {
+      "path": "Data/World58/TileRock02.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "738ba36e791f585e1243d455d36b92d603a373c021a47335b928db39fe6ed9a1",
+      "size": 22922
+    },
+    {
+      "path": "Data/World58/TileRock03.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "8e9ad906b817ddb2f335bdbdbeaede68f0da30571924474ac9b14d15b58bc2a3",
+      "size": 48191
+    },
+    {
+      "path": "Data/World58/TileRock04.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "e2a76dbba33b50e83b2a2b7c42b38e378f5806cd25c1807d4bde7656405bc193",
+      "size": 47016
+    },
+    {
+      "path": "Data/World58/TileRock05.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "d77a501b29c1381f1a53e49caa7448ac88faf49ff16a3a10600db113ae2711a6",
+      "size": 36164
+    },
+    {
+      "path": "Data/World58/TileRock06.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "e4f19f1c93267e5c51870c879b359aa7b9590db19cc3cec69a312eadff2f4595",
+      "size": 26660
+    },
+    {
+      "path": "Data/World58/TileRock07.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "1a7ac8badb61b4fd37e32246fa2c5cb72645099e777290162c4635dd2f75ede5",
+      "size": 33070
+    },
+    {
+      "path": "Data/World58/TileWater01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "fbe5beb16a959113dcae9d27cff13788e6e7fc9ff6e612ec923552c19e9aaee8",
+      "size": 63000
+    },
+    {
+      "path": "Data/World58/TileWood01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "ddf73f6c2a6849cfeb5e8b4e0e764e2e5dc01d12f9ec5b8565dd2b640b5ed4db",
+      "size": 50650
+    },
+    {
+      "path": "Data/World59/EncTerrain59.att",
+      "required": true,
+      "critical": false,
+      "sha256": "966f2744951e6fb09fb4dfde75ffb538c8ae4792c56e37d08e57b97d459357ab",
+      "size": 65540
+    },
+    {
+      "path": "Data/World59/EncTerrain59.map",
+      "required": true,
+      "critical": false,
+      "sha256": "067cf0372ee3bd96d7c9ff077e1e541a5829ff734710115e28d4215be0842d80",
+      "size": 196610
+    },
+    {
+      "path": "Data/World59/EncTerrain59.obj",
+      "required": true,
+      "critical": false,
+      "sha256": "cb3bb86c1e0711f5807181764ade08e98f952bf2884617f6c241cba7dd5c8871",
+      "size": 2314
+    },
+    {
+      "path": "Data/World59/TerrainHeight.OZB",
+      "required": true,
+      "critical": false,
+      "sha256": "d8ca3467194e6418487902af1ac7354d94619ecff4fe4ce2702f929c9294ed2c",
+      "size": 66618
+    },
+    {
+      "path": "Data/World59/TerrainLight.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "a5e5421e1425498ec24cdfdc79ebf908a83f248b07a70535f39d3c678540f291",
+      "size": 23423
+    },
+    {
+      "path": "Data/World59/TileGrass01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "900acaeab3f41dc2f80a066e5f4766b978000666580a7e1d64f9596a18cce354",
+      "size": 70432
+    },
+    {
+      "path": "Data/World59/TileGrass02.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "719235fdb374d3cdbadf4798dfe247a0a0d8b8219d299fba421f8efb4ed7b8e4",
+      "size": 31235
+    },
+    {
+      "path": "Data/World59/TileGround01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "0a107a88287e01a9a20b966b8880f480763e43e632f7fe22eeafa296d6401567",
+      "size": 96282
+    },
+    {
+      "path": "Data/World59/TileGround02.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "18f61276af2380278c3bb08e737bf2cfab2f15fa48820870d0163a43a71da609",
+      "size": 17099
+    },
+    {
+      "path": "Data/World59/TileGround03.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "956ff5c656a8ddc3e621b392c77dc3c217c0594ded2422ccad227ae42fdee6d4",
+      "size": 34562
+    },
+    {
+      "path": "Data/World59/TileRock01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "ae88a73e45848110c5383bbbaa7d19c90984d77878fe9358ba7c1e69eb4a10c2",
+      "size": 100444
+    },
+    {
+      "path": "Data/World59/TileRock02.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "738ba36e791f585e1243d455d36b92d603a373c021a47335b928db39fe6ed9a1",
+      "size": 22922
+    },
+    {
+      "path": "Data/World59/TileRock03.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "8e9ad906b817ddb2f335bdbdbeaede68f0da30571924474ac9b14d15b58bc2a3",
+      "size": 48191
+    },
+    {
+      "path": "Data/World59/TileRock04.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "e2a76dbba33b50e83b2a2b7c42b38e378f5806cd25c1807d4bde7656405bc193",
+      "size": 47016
+    },
+    {
+      "path": "Data/World59/TileRock05.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "d77a501b29c1381f1a53e49caa7448ac88faf49ff16a3a10600db113ae2711a6",
+      "size": 36164
+    },
+    {
+      "path": "Data/World59/TileRock06.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "e4f19f1c93267e5c51870c879b359aa7b9590db19cc3cec69a312eadff2f4595",
+      "size": 26660
+    },
+    {
+      "path": "Data/World59/TileRock07.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "1a7ac8badb61b4fd37e32246fa2c5cb72645099e777290162c4635dd2f75ede5",
+      "size": 33070
+    },
+    {
+      "path": "Data/World59/TileWater01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "fbe5beb16a959113dcae9d27cff13788e6e7fc9ff6e612ec923552c19e9aaee8",
+      "size": 63000
+    },
+    {
+      "path": "Data/World59/TileWood01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "ddf73f6c2a6849cfeb5e8b4e0e764e2e5dc01d12f9ec5b8565dd2b640b5ed4db",
+      "size": 50650
+    },
+    {
+      "path": "Data/World60/EncTerrain60.att",
+      "required": true,
+      "critical": false,
+      "sha256": "9cdb722253a42a10b96ddc60e2e75ee20ae61a91c61179b92888b8ec47b97895",
+      "size": 65540
+    },
+    {
+      "path": "Data/World60/EncTerrain60.map",
+      "required": true,
+      "critical": false,
+      "sha256": "3f128c5c0213787587a03951937baae503bc6097cd58194ad17f331926849822",
+      "size": 196610
+    },
+    {
+      "path": "Data/World60/EncTerrain60.obj",
+      "required": true,
+      "critical": false,
+      "sha256": "8a39b9ff99683bb24ea5d1a0fb22dd06c2cb5e91e535af4ef96eee3ce8485772",
+      "size": 2314
+    },
+    {
+      "path": "Data/World60/TerrainHeight.OZB",
+      "required": true,
+      "critical": false,
+      "sha256": "d8ca3467194e6418487902af1ac7354d94619ecff4fe4ce2702f929c9294ed2c",
+      "size": 66618
+    },
+    {
+      "path": "Data/World60/TerrainLight.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "a5e5421e1425498ec24cdfdc79ebf908a83f248b07a70535f39d3c678540f291",
+      "size": 23423
+    },
+    {
+      "path": "Data/World60/TileGrass01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "900acaeab3f41dc2f80a066e5f4766b978000666580a7e1d64f9596a18cce354",
+      "size": 70432
+    },
+    {
+      "path": "Data/World60/TileGrass02.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "719235fdb374d3cdbadf4798dfe247a0a0d8b8219d299fba421f8efb4ed7b8e4",
+      "size": 31235
+    },
+    {
+      "path": "Data/World60/TileGround01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "0a107a88287e01a9a20b966b8880f480763e43e632f7fe22eeafa296d6401567",
+      "size": 96282
+    },
+    {
+      "path": "Data/World60/TileGround02.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "18f61276af2380278c3bb08e737bf2cfab2f15fa48820870d0163a43a71da609",
+      "size": 17099
+    },
+    {
+      "path": "Data/World60/TileGround03.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "956ff5c656a8ddc3e621b392c77dc3c217c0594ded2422ccad227ae42fdee6d4",
+      "size": 34562
+    },
+    {
+      "path": "Data/World60/TileRock01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "ae88a73e45848110c5383bbbaa7d19c90984d77878fe9358ba7c1e69eb4a10c2",
+      "size": 100444
+    },
+    {
+      "path": "Data/World60/TileRock02.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "738ba36e791f585e1243d455d36b92d603a373c021a47335b928db39fe6ed9a1",
+      "size": 22922
+    },
+    {
+      "path": "Data/World60/TileRock03.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "8e9ad906b817ddb2f335bdbdbeaede68f0da30571924474ac9b14d15b58bc2a3",
+      "size": 48191
+    },
+    {
+      "path": "Data/World60/TileRock04.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "e2a76dbba33b50e83b2a2b7c42b38e378f5806cd25c1807d4bde7656405bc193",
+      "size": 47016
+    },
+    {
+      "path": "Data/World60/TileRock05.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "d77a501b29c1381f1a53e49caa7448ac88faf49ff16a3a10600db113ae2711a6",
+      "size": 36164
+    },
+    {
+      "path": "Data/World60/TileRock06.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "e4f19f1c93267e5c51870c879b359aa7b9590db19cc3cec69a312eadff2f4595",
+      "size": 26660
+    },
+    {
+      "path": "Data/World60/TileRock07.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "1a7ac8badb61b4fd37e32246fa2c5cb72645099e777290162c4635dd2f75ede5",
+      "size": 33070
+    },
+    {
+      "path": "Data/World60/TileWater01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "fbe5beb16a959113dcae9d27cff13788e6e7fc9ff6e612ec923552c19e9aaee8",
+      "size": 63000
+    },
+    {
+      "path": "Data/World60/TileWood01.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "ddf73f6c2a6849cfeb5e8b4e0e764e2e5dc01d12f9ec5b8565dd2b640b5ed4db",
+      "size": 50650
     }
   ],
   "delete": []
