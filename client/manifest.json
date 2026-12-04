@@ -1,5 +1,5 @@
 {
-  "version": "1.2.3",
+  "version": "1.2.4",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -158,8 +158,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "dae4d64722f60da1600f992a91fc6724247b8a445bcf1e55be3026d659df54ee",
-      "size": 536576,
+      "sha256": "40f367528ea689198c1d0d62817b8bd350ea8a50dc930bf1fd7949862057e9cd",
+      "size": 551936,
       "required": true,
       "critical": true
     },
@@ -25959,7 +25959,7 @@
       "critical": false
     },
     {
-      "path": "Data/object34/object01_¿øº».bmd",
+      "path": "Data/object34/object01_┬┐├©┬║┬╗.bmd",
       "sha256": "4526abbfc781d7a53d2494de9e096b9b88e41291f9cd9809993a0a9dc1a284d2",
       "size": 4389,
       "required": true,
@@ -55989,7 +55989,7 @@
       "critical": false
     },
     {
-      "path": "Data/Sound/sÀü»ç¹æ¾î.wav",
+      "path": "Data/Sound/s├Ç├╝┬╗├º┬╣├ª┬¥├«.wav",
       "sha256": "b2fc6aae80f27aae88562f1faea221b18d108a10a339df1cfbe9f21fa73e8bdc",
       "size": 192786,
       "required": true,
@@ -61956,7 +61956,7 @@
       "path": "Data/World53/EncTerrain53.att",
       "required": true,
       "critical": false,
-      "sha256": "f7dfe1dae38cdab0c86e6743a83c6975f1bbfc7100ecaabcd2c70a1672eab820",
+      "sha256": "aff22b89b392c215ee6a17f4cf6d2d836eae3a3ee3b79d1d1eb07843be0d5d99",
       "size": 65540
     },
     {
@@ -61970,8 +61970,8 @@
       "path": "Data/World53/EncTerrain53.obj",
       "required": true,
       "critical": false,
-      "sha256": "bde1590d494b42f3af3cac7f8a9716bf2da68acfd169d236bd314cd4dbe59c4b",
-      "size": 97144
+      "sha256": "7c86769eb1197fdee1512e5dc47d1003903c92b4a5a1cd0ab25943ae8b4429d0",
+      "size": 97594
     },
     {
       "path": "Data/World53/TerrainHeight.OZB",
@@ -63531,7 +63531,7 @@
       "path": "Data/World57/EncTerrain57.att",
       "required": true,
       "critical": false,
-      "sha256": "420d5d1b56ad48591ea4e01dc63aa30f6afc6931854cf97aed62733b1fa9607e",
+      "sha256": "68409dec7e2ddebacf4f3702f14ad61f5a1e05897e309d5ae514ac47f57b6afa",
       "size": 65540
     },
     {
@@ -63545,8 +63545,8 @@
       "path": "Data/World57/EncTerrain57.obj",
       "required": true,
       "critical": false,
-      "sha256": "8d5bc6c3a7d044488d0982204058d2c2b389f789f45c4b558ebe93519a615e2b",
-      "size": 1594
+      "sha256": "6260916880e7c16fa845c321569400bcffc6e36ee6dbbd8b7cfd4d36b1a25d56",
+      "size": 2494
     },
     {
       "path": "Data/World57/TerrainHeight.OZB",
@@ -63559,8 +63559,8 @@
       "path": "Data/World57/TerrainLight.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "4933a556c9bb555f5a8ec092255b0dadbbfbed4839806b7d0077083a89ddc3d1",
-      "size": 2164
+      "sha256": "1d4fe2b71100af078a840d7caa42568c0d27f8d11ec5edcfde2bc327233869fd",
+      "size": 2168
     },
     {
       "path": "Data/World57/TileGrass01.OZJ",
@@ -63664,7 +63664,7 @@
       "path": "Data/World58/EncTerrain58.att",
       "required": true,
       "critical": false,
-      "sha256": "b23a3bb7bc2658e3e0c0c96b5c02343487d3b47974b30cba189eab45ebfe459a",
+      "sha256": "5d82659ad83d59bac1279310252a31cec5138482c987ed1cd87d9abf46794cc2",
       "size": 65540
     },
     {
@@ -63678,8 +63678,8 @@
       "path": "Data/World58/EncTerrain58.obj",
       "required": true,
       "critical": false,
-      "sha256": "797703abf177ccc9240a094614128fdbe5e71f2dca29eadf2a5b8fbb3d29d848",
-      "size": 1654
+      "sha256": "ed2055671140e172b448e7ed0eb8e285e81ed9fd751f2f9c9d82d92ad1e6e657",
+      "size": 2314
     },
     {
       "path": "Data/World58/TerrainHeight.OZB",
@@ -63692,8 +63692,8 @@
       "path": "Data/World58/TerrainLight.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "86b82e6fc23acab93b4a0af3e07f122bc874c63f48123777625efe249c4589de",
-      "size": 2161
+      "sha256": "f611a160b8c0e35a707e87ea29c36b5ecf0589c0fb653e680a3b4178fd57f1d3",
+      "size": 2146
     },
     {
       "path": "Data/World58/TileGrass01.OZJ",
@@ -63797,7 +63797,7 @@
       "path": "Data/World59/EncTerrain59.att",
       "required": true,
       "critical": false,
-      "sha256": "0603bb4387a6ad0a41ea4ec2744f9ccf1f6bf3d1e1846fe76b9afc3364888d1b",
+      "sha256": "2484e29603587262fdf18dd5839618b20e4818253eac2cc8d33efac23e37ffd6",
       "size": 65540
     },
     {
@@ -63811,8 +63811,8 @@
       "path": "Data/World59/EncTerrain59.obj",
       "required": true,
       "critical": false,
-      "sha256": "37c7aea7c9d9dc4b93b56773c13406d9e05d9680ddad699dd6f2d58d5f1ba2ac",
-      "size": 1714
+      "sha256": "ca8f69d59bc877c47a089d1bb7435e8092aa07b2aacb42d80d2743b720205cee",
+      "size": 2224
     },
     {
       "path": "Data/World59/TerrainHeight.OZB",
@@ -63825,8 +63825,8 @@
       "path": "Data/World59/TerrainLight.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "8dc1c22913e01efc1ea4469e104676ff16b019c392569f4eca69082c6c7e1882",
-      "size": 2108
+      "sha256": "05b165950704caa52a4ef6b5c42c82785fb47deb7a526b21163cb601baf4f813",
+      "size": 2078
     },
     {
       "path": "Data/World59/TileGrass01.OZJ",
@@ -63930,7 +63930,7 @@
       "path": "Data/World60/EncTerrain60.att",
       "required": true,
       "critical": false,
-      "sha256": "21395db5256eecae76f131c69e9d531c99e66f19c7b7b3681a8efdcdf1c09236",
+      "sha256": "68d707238b3160fd7683a9b6ba65b7a659d0718c571cd4f48900fce3447c910a",
       "size": 65540
     },
     {
@@ -63944,8 +63944,8 @@
       "path": "Data/World60/EncTerrain60.obj",
       "required": true,
       "critical": false,
-      "sha256": "83bee4acab906dabd01facd70baf5afedb6998e69c63b2788857922327efa522",
-      "size": 1894
+      "sha256": "29e642302ea94cbc607966fae2e6ce07bf87ecb8354066fba5bacd141d3cbcb1",
+      "size": 2494
     },
     {
       "path": "Data/World60/TerrainHeight.OZB",
@@ -63958,8 +63958,8 @@
       "path": "Data/World60/TerrainLight.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "5f14d779c11330c518d8d526a1321c86dce348406c3803de368e2782c43af1cb",
-      "size": 2124
+      "sha256": "e0f79a1cac81be25ed7e9d9168319201270996d183eb52265dae672af953e331",
+      "size": 2111
     },
     {
       "path": "Data/World60/TileGrass01.OZJ",
