@@ -1,5 +1,5 @@
 {
-  "version": "1.2.6",
+  "version": "1.2.7",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -158,8 +158,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "1afc2dbb745d968112f0678d602213357fb26a817a728ccfa7f88f9a1637c810",
-      "size": 551936,
+      "sha256": "023e04dec3cb51a463acbab3b9ee183ce7d235fa294aff54a0143c5833d6902d",
+      "size": 557568,
       "required": true,
       "critical": true
     },
@@ -64100,6 +64100,13 @@
       "critical": false,
       "sha256": "2b7b261e44f36a8e960a36e4fc5ca10bfbffe3c908d3171180d2ac6839b76f6e",
       "size": 262558
+    },
+    {
+      "path": "Data/Custom/Reinos/bandeiras-paises.hat",
+      "required": true,
+      "critical": false,
+      "sha256": "a82265678a353af89fbd018bdca53e896245ebac04fc67382523b537e33cc444",
+      "size": 1048584
     }
   ],
   "delete": []
