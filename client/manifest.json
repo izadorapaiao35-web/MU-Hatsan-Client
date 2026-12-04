@@ -1,5 +1,5 @@
 {
-  "version": "1.1.8",
+  "version": "1.1.9",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -158,8 +158,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "d46c366810ab055ff3d2c35dea653d68e7b8d3b863e0baf0d6a38cc18a26ccf9",
-      "size": 521728,
+      "sha256": "a5bec624b2d9b0d7a45eb75769ffca97ff9381177f0f33c2e4f40001adf57db6",
+      "size": 529920,
       "required": true,
       "critical": true
     },
@@ -61970,8 +61970,8 @@
       "path": "Data/World53/EncTerrain53.obj",
       "required": true,
       "critical": false,
-      "sha256": "bb7de57437a6773f073108d3df33cafd934fe7a09b2b3c52f73eda5a0f79bf47",
-      "size": 99214
+      "sha256": "bd89b6f03cda4006959de00638a6c1772839fda9264f2c26699ad1fe6f41019f",
+      "size": 100024
     },
     {
       "path": "Data/World53/TerrainHeight.OZB",
@@ -64058,6 +64058,48 @@
       "critical": false,
       "sha256": "e72afe201675187e5aa3c8a5a23063bf558c02848a03b49659eff779b9489d78",
       "size": 10507
+    },
+    {
+      "path": "Data/Custom/Reinos/card-castelo.hat",
+      "required": true,
+      "critical": false,
+      "sha256": "17403342f2459f68af6c7578a26616c4ed06b40fd1e551baa22778cdb46d3414",
+      "size": 524296
+    },
+    {
+      "path": "Data/Custom/Reinos/estandartes-reais.hat",
+      "required": true,
+      "critical": false,
+      "sha256": "c6b5e4c2e9e40cd2921aab1fcf37ddf7a406a99dceb8956d4d83a9e9ed81efa1",
+      "size": 524296
+    },
+    {
+      "path": "Data/NPC/duprian_body.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "adc42649582377a67e4c4ce10aff236c324c276e57b25d194891cece2018cd5c",
+      "size": 79229
+    },
+    {
+      "path": "Data/NPC/duprian_coat.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "5992b8c1202b1532d3271be711fd8b02db138a7c15b485d26c5ca5e152d3eae7",
+      "size": 72200
+    },
+    {
+      "path": "Data/NPC/duprian_head.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "811a6374a9d8a887f113b42136f3aee7208c5f6b40fc5f93354fe87a0e53143d",
+      "size": 31769
+    },
+    {
+      "path": "Data/NPC/HatsanSteward.bmd",
+      "required": true,
+      "critical": false,
+      "sha256": "2b7b261e44f36a8e960a36e4fc5ca10bfbffe3c908d3171180d2ac6839b76f6e",
+      "size": 262558
     }
   ],
   "delete": []
