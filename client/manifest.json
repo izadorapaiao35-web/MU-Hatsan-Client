@@ -1,5 +1,5 @@
 {
-  "version": "1.1.7",
+  "version": "1.1.8",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -158,8 +158,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "91c0a480e92fc3f4f09cefe536bdbe92eb6bfbaf68de9bad098e5f1f268b055b",
-      "size": 520704,
+      "sha256": "d46c366810ab055ff3d2c35dea653d68e7b8d3b863e0baf0d6a38cc18a26ccf9",
+      "size": 521728,
       "required": true,
       "critical": true
     },
@@ -61956,7 +61956,7 @@
       "path": "Data/World53/EncTerrain53.att",
       "required": true,
       "critical": false,
-      "sha256": "0fe6e7040a9ddc98b2b8f3e81744eb90dda6929f5186ff05b51243f16e731a86",
+      "sha256": "c062e5a6e49e3fa7e42b7a7d3e23626835fa9b057d4ceef5003abc092e89f7b1",
       "size": 65540
     },
     {
@@ -61970,8 +61970,8 @@
       "path": "Data/World53/EncTerrain53.obj",
       "required": true,
       "critical": false,
-      "sha256": "20475ec09bfd22764fa058d4b9815597c14bfbef2efafe87f7a6e041f515a9f5",
-      "size": 102064
+      "sha256": "bb7de57437a6773f073108d3df33cafd934fe7a09b2b3c52f73eda5a0f79bf47",
+      "size": 99214
     },
     {
       "path": "Data/World53/TerrainHeight.OZB",
@@ -61984,8 +61984,8 @@
       "path": "Data/World53/TerrainLight.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "a5e5421e1425498ec24cdfdc79ebf908a83f248b07a70535f39d3c678540f291",
-      "size": 23423
+      "sha256": "e3a8f82034cbd13f160175635b3943de9916dc2511c813483dd1f665cd5379a8",
+      "size": 23012
     },
     {
       "path": "Data/World53/TileGrass01.OZJ",
@@ -63300,8 +63300,8 @@
       "path": "Data/World53/HatsanPortas.txt",
       "required": true,
       "critical": false,
-      "sha256": "b9b71b100feb43fb403aad9973f41652ef26dec1c3d6b91f5deeff625a3e6f61",
-      "size": 1204
+      "sha256": "9fc08219d4e848746e40ee8c8dc4fb4149870a585f91afbd5d41e94a556884a0",
+      "size": 1284
     },
     {
       "path": "Data/Custom/Reinos/reino-proprio.hat",
@@ -63531,85 +63531,85 @@
       "path": "Data/World57/EncTerrain57.att",
       "required": true,
       "critical": false,
-      "sha256": "6e290b604a456cb3b8e25477cda9736025af7f03a96cd8e0e3bc9bed55c0d6e8",
+      "sha256": "420d5d1b56ad48591ea4e01dc63aa30f6afc6931854cf97aed62733b1fa9607e",
       "size": 65540
     },
     {
       "path": "Data/World57/EncTerrain57.map",
       "required": true,
       "critical": false,
-      "sha256": "84567c2f74720484a8915b414763c430cbdf8c42a2789ed88a7d6808227714ff",
+      "sha256": "bdd004f9b3aa76ac78a647da6c32c9d04969ac4a4aa31655168425526860781b",
       "size": 196610
     },
     {
       "path": "Data/World57/EncTerrain57.obj",
       "required": true,
       "critical": false,
-      "sha256": "4230493997cb1e507beb1fe02d56e254a0935943280b537f7c5d2ec9e81970bc",
-      "size": 2314
+      "sha256": "7dfb737c10f83ebfbbc4ed9ccc8ac0a0cc8399b3bb61096a5fa95eeaf92e7acd",
+      "size": 2134
     },
     {
       "path": "Data/World57/TerrainHeight.OZB",
       "required": true,
       "critical": false,
-      "sha256": "d8ca3467194e6418487902af1ac7354d94619ecff4fe4ce2702f929c9294ed2c",
+      "sha256": "2632b5356bcd93ba1137fe57713f6db3965611172cc5975c8dff2a92f7ce94f4",
       "size": 66618
     },
     {
       "path": "Data/World57/TerrainLight.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "a5e5421e1425498ec24cdfdc79ebf908a83f248b07a70535f39d3c678540f291",
-      "size": 23423
+      "sha256": "4933a556c9bb555f5a8ec092255b0dadbbfbed4839806b7d0077083a89ddc3d1",
+      "size": 2164
     },
     {
       "path": "Data/World57/TileGrass01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "900acaeab3f41dc2f80a066e5f4766b978000666580a7e1d64f9596a18cce354",
-      "size": 70432
+      "sha256": "029a464ed5e9e4d3fdf3f5bcffad803c18d80c5509235992a3215fdb621180c8",
+      "size": 15839
     },
     {
       "path": "Data/World57/TileGrass02.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "719235fdb374d3cdbadf4798dfe247a0a0d8b8219d299fba421f8efb4ed7b8e4",
-      "size": 31235
+      "sha256": "27a465e7e707385c1fb9836e76b091d03bf8831cd40a484bc2a09f8761833716",
+      "size": 31007
     },
     {
       "path": "Data/World57/TileGround01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "0a107a88287e01a9a20b966b8880f480763e43e632f7fe22eeafa296d6401567",
-      "size": 96282
+      "sha256": "66ca817f55a53d7d1a0130c00491fb61008dbd4e0432cf3c051ca553135c70ac",
+      "size": 17573
     },
     {
       "path": "Data/World57/TileGround02.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "18f61276af2380278c3bb08e737bf2cfab2f15fa48820870d0163a43a71da609",
-      "size": 17099
+      "sha256": "814344b57c60ad448e95402eb5ace640575b766b09d1d4dafc507cc1e2415ed3",
+      "size": 31298
     },
     {
       "path": "Data/World57/TileGround03.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "956ff5c656a8ddc3e621b392c77dc3c217c0594ded2422ccad227ae42fdee6d4",
-      "size": 34562
+      "sha256": "020a04b656230a909c8a759eaba14d261e274de36c345b218f19cdbbfc90d051",
+      "size": 42087
     },
     {
       "path": "Data/World57/TileRock01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "ae88a73e45848110c5383bbbaa7d19c90984d77878fe9358ba7c1e69eb4a10c2",
-      "size": 100444
+      "sha256": "767c00636e5c0e8037a7bd0bf5eb7a2816ad167cd49b9c8fb6b6b1358b292f2c",
+      "size": 1675
     },
     {
       "path": "Data/World57/TileRock02.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "738ba36e791f585e1243d455d36b92d603a373c021a47335b928db39fe6ed9a1",
-      "size": 22922
+      "sha256": "020a04b656230a909c8a759eaba14d261e274de36c345b218f19cdbbfc90d051",
+      "size": 42087
     },
     {
       "path": "Data/World57/TileRock03.OZJ",
@@ -63657,92 +63657,92 @@
       "path": "Data/World57/TileWood01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "ddf73f6c2a6849cfeb5e8b4e0e764e2e5dc01d12f9ec5b8565dd2b640b5ed4db",
-      "size": 50650
+      "sha256": "17e8e6fcb79360b7c02f254799e49a9c64a4b107c59eba675bbf9fe6e930f47b",
+      "size": 11492
     },
     {
       "path": "Data/World58/EncTerrain58.att",
       "required": true,
       "critical": false,
-      "sha256": "e1c970b162c362290c28dc9ff0d18143a3a080111fc47fff4eb7feb584c8f690",
+      "sha256": "b23a3bb7bc2658e3e0c0c96b5c02343487d3b47974b30cba189eab45ebfe459a",
       "size": 65540
     },
     {
       "path": "Data/World58/EncTerrain58.map",
       "required": true,
       "critical": false,
-      "sha256": "638d7f217f7070b9cc3e02ad3f00f7fe1b6cfb97549b67bd4eede71d0bdeda9f",
+      "sha256": "a6e2de7ef50aeddcfabc45ed4b9ba664e3a213a9da2e9511eec990a7333d63e7",
       "size": 196610
     },
     {
       "path": "Data/World58/EncTerrain58.obj",
       "required": true,
       "critical": false,
-      "sha256": "e34010b376905972e304c24666862be032ab0aac35de04df9d4e6ff8a06d4574",
-      "size": 2314
+      "sha256": "81785551ee8f5c82fa60a23563da4a7f16fb79a6bd837edef86ead3e43474d1a",
+      "size": 2074
     },
     {
       "path": "Data/World58/TerrainHeight.OZB",
       "required": true,
       "critical": false,
-      "sha256": "d8ca3467194e6418487902af1ac7354d94619ecff4fe4ce2702f929c9294ed2c",
+      "sha256": "2632b5356bcd93ba1137fe57713f6db3965611172cc5975c8dff2a92f7ce94f4",
       "size": 66618
     },
     {
       "path": "Data/World58/TerrainLight.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "a5e5421e1425498ec24cdfdc79ebf908a83f248b07a70535f39d3c678540f291",
-      "size": 23423
+      "sha256": "86b82e6fc23acab93b4a0af3e07f122bc874c63f48123777625efe249c4589de",
+      "size": 2161
     },
     {
       "path": "Data/World58/TileGrass01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "900acaeab3f41dc2f80a066e5f4766b978000666580a7e1d64f9596a18cce354",
-      "size": 70432
+      "sha256": "1bac4db978e028ead330e3d24c4266761a832031d976f2e2815562609f9d7410",
+      "size": 17164
     },
     {
       "path": "Data/World58/TileGrass02.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "719235fdb374d3cdbadf4798dfe247a0a0d8b8219d299fba421f8efb4ed7b8e4",
-      "size": 31235
+      "sha256": "27a465e7e707385c1fb9836e76b091d03bf8831cd40a484bc2a09f8761833716",
+      "size": 31007
     },
     {
       "path": "Data/World58/TileGround01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "0a107a88287e01a9a20b966b8880f480763e43e632f7fe22eeafa296d6401567",
-      "size": 96282
+      "sha256": "66ca817f55a53d7d1a0130c00491fb61008dbd4e0432cf3c051ca553135c70ac",
+      "size": 17573
     },
     {
       "path": "Data/World58/TileGround02.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "18f61276af2380278c3bb08e737bf2cfab2f15fa48820870d0163a43a71da609",
-      "size": 17099
+      "sha256": "814344b57c60ad448e95402eb5ace640575b766b09d1d4dafc507cc1e2415ed3",
+      "size": 31298
     },
     {
       "path": "Data/World58/TileGround03.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "956ff5c656a8ddc3e621b392c77dc3c217c0594ded2422ccad227ae42fdee6d4",
-      "size": 34562
+      "sha256": "ae90fa45e5fd10b6808367c235e33108fb30f393727756dbb0b7be274d048ec3",
+      "size": 44540
     },
     {
       "path": "Data/World58/TileRock01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "ae88a73e45848110c5383bbbaa7d19c90984d77878fe9358ba7c1e69eb4a10c2",
-      "size": 100444
+      "sha256": "767c00636e5c0e8037a7bd0bf5eb7a2816ad167cd49b9c8fb6b6b1358b292f2c",
+      "size": 1675
     },
     {
       "path": "Data/World58/TileRock02.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "738ba36e791f585e1243d455d36b92d603a373c021a47335b928db39fe6ed9a1",
-      "size": 22922
+      "sha256": "ae90fa45e5fd10b6808367c235e33108fb30f393727756dbb0b7be274d048ec3",
+      "size": 44540
     },
     {
       "path": "Data/World58/TileRock03.OZJ",
@@ -63790,92 +63790,92 @@
       "path": "Data/World58/TileWood01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "ddf73f6c2a6849cfeb5e8b4e0e764e2e5dc01d12f9ec5b8565dd2b640b5ed4db",
-      "size": 50650
+      "sha256": "d480c40a57448a0213e137be6bbe84889f32213b80ff1bc3ceb2917d9d47f130",
+      "size": 12892
     },
     {
       "path": "Data/World59/EncTerrain59.att",
       "required": true,
       "critical": false,
-      "sha256": "966f2744951e6fb09fb4dfde75ffb538c8ae4792c56e37d08e57b97d459357ab",
+      "sha256": "0603bb4387a6ad0a41ea4ec2744f9ccf1f6bf3d1e1846fe76b9afc3364888d1b",
       "size": 65540
     },
     {
       "path": "Data/World59/EncTerrain59.map",
       "required": true,
       "critical": false,
-      "sha256": "067cf0372ee3bd96d7c9ff077e1e541a5829ff734710115e28d4215be0842d80",
+      "sha256": "d0c1fab8d7045242cf9809957584b988741954d53c9df786677479111f0d3a8a",
       "size": 196610
     },
     {
       "path": "Data/World59/EncTerrain59.obj",
       "required": true,
       "critical": false,
-      "sha256": "cb3bb86c1e0711f5807181764ade08e98f952bf2884617f6c241cba7dd5c8871",
-      "size": 2314
+      "sha256": "8f724ba44198097b3dbfe1e906f9d7246a7e5753830d5a84c252bd7d07366e18",
+      "size": 2074
     },
     {
       "path": "Data/World59/TerrainHeight.OZB",
       "required": true,
       "critical": false,
-      "sha256": "d8ca3467194e6418487902af1ac7354d94619ecff4fe4ce2702f929c9294ed2c",
+      "sha256": "2632b5356bcd93ba1137fe57713f6db3965611172cc5975c8dff2a92f7ce94f4",
       "size": 66618
     },
     {
       "path": "Data/World59/TerrainLight.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "a5e5421e1425498ec24cdfdc79ebf908a83f248b07a70535f39d3c678540f291",
-      "size": 23423
+      "sha256": "8dc1c22913e01efc1ea4469e104676ff16b019c392569f4eca69082c6c7e1882",
+      "size": 2108
     },
     {
       "path": "Data/World59/TileGrass01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "900acaeab3f41dc2f80a066e5f4766b978000666580a7e1d64f9596a18cce354",
-      "size": 70432
+      "sha256": "6b6fa6433d528ae111e4cd54f4c1186c08343923f47371e9f368847cafafbde6",
+      "size": 15514
     },
     {
       "path": "Data/World59/TileGrass02.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "719235fdb374d3cdbadf4798dfe247a0a0d8b8219d299fba421f8efb4ed7b8e4",
-      "size": 31235
+      "sha256": "27a465e7e707385c1fb9836e76b091d03bf8831cd40a484bc2a09f8761833716",
+      "size": 31007
     },
     {
       "path": "Data/World59/TileGround01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "0a107a88287e01a9a20b966b8880f480763e43e632f7fe22eeafa296d6401567",
-      "size": 96282
+      "sha256": "66ca817f55a53d7d1a0130c00491fb61008dbd4e0432cf3c051ca553135c70ac",
+      "size": 17573
     },
     {
       "path": "Data/World59/TileGround02.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "18f61276af2380278c3bb08e737bf2cfab2f15fa48820870d0163a43a71da609",
-      "size": 17099
+      "sha256": "814344b57c60ad448e95402eb5ace640575b766b09d1d4dafc507cc1e2415ed3",
+      "size": 31298
     },
     {
       "path": "Data/World59/TileGround03.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "956ff5c656a8ddc3e621b392c77dc3c217c0594ded2422ccad227ae42fdee6d4",
-      "size": 34562
+      "sha256": "2f9e889cacb27f539e2538585a42a09337dc6376d7ef8bf6a61b1a724c5cdec0",
+      "size": 39707
     },
     {
       "path": "Data/World59/TileRock01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "ae88a73e45848110c5383bbbaa7d19c90984d77878fe9358ba7c1e69eb4a10c2",
-      "size": 100444
+      "sha256": "767c00636e5c0e8037a7bd0bf5eb7a2816ad167cd49b9c8fb6b6b1358b292f2c",
+      "size": 1675
     },
     {
       "path": "Data/World59/TileRock02.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "738ba36e791f585e1243d455d36b92d603a373c021a47335b928db39fe6ed9a1",
-      "size": 22922
+      "sha256": "2f9e889cacb27f539e2538585a42a09337dc6376d7ef8bf6a61b1a724c5cdec0",
+      "size": 39707
     },
     {
       "path": "Data/World59/TileRock03.OZJ",
@@ -63923,92 +63923,92 @@
       "path": "Data/World59/TileWood01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "ddf73f6c2a6849cfeb5e8b4e0e764e2e5dc01d12f9ec5b8565dd2b640b5ed4db",
-      "size": 50650
+      "sha256": "cf7dfca777b2a770a5d9cb58f06d256515c274832b210cce3b581da4ccf98d7e",
+      "size": 11478
     },
     {
       "path": "Data/World60/EncTerrain60.att",
       "required": true,
       "critical": false,
-      "sha256": "9cdb722253a42a10b96ddc60e2e75ee20ae61a91c61179b92888b8ec47b97895",
+      "sha256": "21395db5256eecae76f131c69e9d531c99e66f19c7b7b3681a8efdcdf1c09236",
       "size": 65540
     },
     {
       "path": "Data/World60/EncTerrain60.map",
       "required": true,
       "critical": false,
-      "sha256": "3f128c5c0213787587a03951937baae503bc6097cd58194ad17f331926849822",
+      "sha256": "9a46eb2dbdd4e05b95d66c988548ecef72e40e90cb39c952327132acba3c0103",
       "size": 196610
     },
     {
       "path": "Data/World60/EncTerrain60.obj",
       "required": true,
       "critical": false,
-      "sha256": "8a39b9ff99683bb24ea5d1a0fb22dd06c2cb5e91e535af4ef96eee3ce8485772",
-      "size": 2314
+      "sha256": "8cf8f4f38d85290c5c8847d84ba2777ad18e43628a30673295d60c82f24c8d04",
+      "size": 2254
     },
     {
       "path": "Data/World60/TerrainHeight.OZB",
       "required": true,
       "critical": false,
-      "sha256": "d8ca3467194e6418487902af1ac7354d94619ecff4fe4ce2702f929c9294ed2c",
+      "sha256": "2632b5356bcd93ba1137fe57713f6db3965611172cc5975c8dff2a92f7ce94f4",
       "size": 66618
     },
     {
       "path": "Data/World60/TerrainLight.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "a5e5421e1425498ec24cdfdc79ebf908a83f248b07a70535f39d3c678540f291",
-      "size": 23423
+      "sha256": "5f14d779c11330c518d8d526a1321c86dce348406c3803de368e2782c43af1cb",
+      "size": 2124
     },
     {
       "path": "Data/World60/TileGrass01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "900acaeab3f41dc2f80a066e5f4766b978000666580a7e1d64f9596a18cce354",
-      "size": 70432
+      "sha256": "ceb92b53a67e4d8ebba840a86280ee146a68bf18b76439892a3816b2f3c19937",
+      "size": 14740
     },
     {
       "path": "Data/World60/TileGrass02.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "719235fdb374d3cdbadf4798dfe247a0a0d8b8219d299fba421f8efb4ed7b8e4",
-      "size": 31235
+      "sha256": "27a465e7e707385c1fb9836e76b091d03bf8831cd40a484bc2a09f8761833716",
+      "size": 31007
     },
     {
       "path": "Data/World60/TileGround01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "0a107a88287e01a9a20b966b8880f480763e43e632f7fe22eeafa296d6401567",
-      "size": 96282
+      "sha256": "66ca817f55a53d7d1a0130c00491fb61008dbd4e0432cf3c051ca553135c70ac",
+      "size": 17573
     },
     {
       "path": "Data/World60/TileGround02.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "18f61276af2380278c3bb08e737bf2cfab2f15fa48820870d0163a43a71da609",
-      "size": 17099
+      "sha256": "814344b57c60ad448e95402eb5ace640575b766b09d1d4dafc507cc1e2415ed3",
+      "size": 31298
     },
     {
       "path": "Data/World60/TileGround03.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "956ff5c656a8ddc3e621b392c77dc3c217c0594ded2422ccad227ae42fdee6d4",
-      "size": 34562
+      "sha256": "3a6b64a9bfd1b9e46dbc17f2f4c67bd2998b32a616e175fd393e415f145cb2eb",
+      "size": 40275
     },
     {
       "path": "Data/World60/TileRock01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "ae88a73e45848110c5383bbbaa7d19c90984d77878fe9358ba7c1e69eb4a10c2",
-      "size": 100444
+      "sha256": "767c00636e5c0e8037a7bd0bf5eb7a2816ad167cd49b9c8fb6b6b1358b292f2c",
+      "size": 1675
     },
     {
       "path": "Data/World60/TileRock02.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "738ba36e791f585e1243d455d36b92d603a373c021a47335b928db39fe6ed9a1",
-      "size": 22922
+      "sha256": "3a6b64a9bfd1b9e46dbc17f2f4c67bd2998b32a616e175fd393e415f145cb2eb",
+      "size": 40275
     },
     {
       "path": "Data/World60/TileRock03.OZJ",
@@ -64056,8 +64056,8 @@
       "path": "Data/World60/TileWood01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "ddf73f6c2a6849cfeb5e8b4e0e764e2e5dc01d12f9ec5b8565dd2b640b5ed4db",
-      "size": 50650
+      "sha256": "e72afe201675187e5aa3c8a5a23063bf558c02848a03b49659eff779b9489d78",
+      "size": 10507
     }
   ],
   "delete": []
