@@ -1,8 +1,8 @@
 {
   "version": "1.2.4",
   "manifestUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/manifest.json",
-  "manifestSha256": "859fd53604a48bd3068b2cb5a6556127e820ac1c02654e733345350ce491ea74",
-  "manifestSize": 1924084,
+  "manifestSha256": "299fa2f063c53108b2d9abd675ad92a3598d4d60bb18fde891eb42eec41ebe3e",
+  "manifestSize": 1924042,
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "fullCheckIntervalHours": 168,
   "criticalFiles": [
