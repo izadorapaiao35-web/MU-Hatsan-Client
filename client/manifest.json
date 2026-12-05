@@ -1,5 +1,5 @@
 {
-  "version": "1.3.6",
+  "version": "1.3.7",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -158,7 +158,7 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "91e335357948dc81094c860db8ddf1e5bf0a6a9b3e1ffd681a683845cda2f231",
+      "sha256": "f0a462d70528987e57969f793ee2432c14c52095f92972731d25fd371d371db8",
       "size": 566272,
       "required": true,
       "critical": true
@@ -11274,7 +11274,7 @@
     },
     {
       "path": "Data/Local/item.bmd",
-      "sha256": "b6d51c38fe0a119a93403429d7d1a62e7c0af2bcc2ee81950ec8c3884bba78a7",
+      "sha256": "958950440afc692f1cfc9bc1090c4d747571cf606668fac782b1f90bbf131c6a",
       "size": 688132,
       "required": true,
       "critical": false
@@ -64149,6 +64149,13 @@
       "critical": false,
       "sha256": "6edbbd2b25df352bfb0b273e07321841905146004c67f619e2357eb7e2d10c42",
       "size": 21062
+    },
+    {
+      "path": "Data/Item/Jewel96.bmd",
+      "required": true,
+      "critical": false,
+      "sha256": "1659fc9694ff1bd23e811e93015e654400b2aeb8af9a36ee5d3dfd587ac6863a",
+      "size": 43216
     }
   ],
   "delete": []
