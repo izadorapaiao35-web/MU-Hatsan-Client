@@ -1,5 +1,5 @@
 {
-  "version": "1.3.1",
+  "version": "1.3.2",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -158,8 +158,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "8689e02112a4af75516ca69ace64cac0a16c79e60775e5f5ac2578a4b07d2071",
-      "size": 564224,
+      "sha256": "a7ece530281aa9be7007bbce1acb9e9365b63cec973e78c74be157d8e625641d",
+      "size": 564736,
       "required": true,
       "critical": true
     },
@@ -11274,7 +11274,7 @@
     },
     {
       "path": "Data/Local/item.bmd",
-      "sha256": "e4451546c3e102032b0fd6055fec4833a629ce810a49eb9d6f8ba34024c49ef9",
+      "sha256": "fdbf02d550461581ea8c2f11beb55363e6d6e851f227e2956ec494efcc2320d4",
       "size": 688132,
       "required": true,
       "critical": false
@@ -64107,6 +64107,27 @@
       "critical": false,
       "sha256": "a82265678a353af89fbd018bdca53e896245ebac04fc67382523b537e33cc444",
       "size": 1048584
+    },
+    {
+      "path": "Data/Item/Jewel93.bmd",
+      "required": true,
+      "critical": false,
+      "sha256": "a77263c623211c3cf69a446c2322695a58e13acd62e55becd1219977cedb1d14",
+      "size": 7412
+    },
+    {
+      "path": "Data/Item/Jewel94.bmd",
+      "required": true,
+      "critical": false,
+      "sha256": "1ca9d3dcbd6e71b8ab8e07d64c5c53dbe778933507176b1e632a1c3585b0e173",
+      "size": 7410
+    },
+    {
+      "path": "Data/Item/Jewel95.bmd",
+      "required": true,
+      "critical": false,
+      "sha256": "a77263c623211c3cf69a446c2322695a58e13acd62e55becd1219977cedb1d14",
+      "size": 7412
     }
   ],
   "delete": []
