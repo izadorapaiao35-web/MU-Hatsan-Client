@@ -1,5 +1,5 @@
 {
-  "version": "1.3.4",
+  "version": "1.3.5",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -11274,7 +11274,7 @@
     },
     {
       "path": "Data/Local/item.bmd",
-      "sha256": "fdbf02d550461581ea8c2f11beb55363e6d6e851f227e2956ec494efcc2320d4",
+      "sha256": "b6d51c38fe0a119a93403429d7d1a62e7c0af2bcc2ee81950ec8c3884bba78a7",
       "size": 688132,
       "required": true,
       "critical": false
@@ -64119,8 +64119,8 @@
       "path": "Data/Item/Jewel94.bmd",
       "required": true,
       "critical": false,
-      "sha256": "1ca9d3dcbd6e71b8ab8e07d64c5c53dbe778933507176b1e632a1c3585b0e173",
-      "size": 7410
+      "sha256": "4d8deee4e7a3bc2a03363eabe83c47215bc79499d4dd29136fa08c30dd39d69c",
+      "size": 43216
     },
     {
       "path": "Data/Item/Jewel95.bmd",
@@ -64142,6 +64142,13 @@
       "critical": false,
       "sha256": "01768f68133766a258b2346779fba419070590a88e22f9c1030fd7159b2e0ed5",
       "size": 13309
+    },
+    {
+      "path": "Data/Item/EPotionR.OZJ",
+      "required": true,
+      "critical": false,
+      "sha256": "6edbbd2b25df352bfb0b273e07321841905146004c67f619e2357eb7e2d10c42",
+      "size": 21062
     }
   ],
   "delete": []
