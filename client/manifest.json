@@ -1,5 +1,5 @@
 {
-  "version": "1.5.5",
+  "version": "1.5.6",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -158,8 +158,8 @@
     },
     {
       "path": "Customs.dll",
-      "sha256": "95a38c0b4cded7f5f91efc2eba52e00f477a1d8bcd6185a3b65a91b8e8ca0c28",
-      "size": 572416,
+      "sha256": "885f0fdce62e0b518e9007f6b7e88570e68b88390098b38834da350b97b5ed3a",
+      "size": 573952,
       "required": true,
       "critical": true
     },
@@ -64210,7 +64210,7 @@
       "path": "Data/World61/EncTerrain61.map",
       "required": true,
       "critical": false,
-      "sha256": "a8bc82da477834e280cd0c20854909b81e75305c0c45c2059796f8a926e22b80",
+      "sha256": "9c79fc61119a8a0b4d51cb48da064799b4fbe5e4c59c1050faf39facf34bfedd",
       "size": 196610
     },
     {
@@ -64231,8 +64231,8 @@
       "path": "Data/World61/TerrainLight.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "0ea1644bb5d3acacedf9ccd2c76e952c92460ff94f73b40fc4211e32f947aee1",
-      "size": 18123
+      "sha256": "a31215698409ef60a6fee90dddafe1a1a1da313018c0afd0bb315107a2f6d1b1",
+      "size": 1677
     },
     {
       "path": "Data/World61/TileGrass01.OZJ",
@@ -64273,15 +64273,15 @@
       "path": "Data/World61/TileRock01.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "ae88a73e45848110c5383bbbaa7d19c90984d77878fe9358ba7c1e69eb4a10c2",
-      "size": 100444
+      "sha256": "767c00636e5c0e8037a7bd0bf5eb7a2816ad167cd49b9c8fb6b6b1358b292f2c",
+      "size": 1675
     },
     {
       "path": "Data/World61/TileRock02.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "738ba36e791f585e1243d455d36b92d603a373c021a47335b928db39fe6ed9a1",
-      "size": 22922
+      "sha256": "ae88a73e45848110c5383bbbaa7d19c90984d77878fe9358ba7c1e69eb4a10c2",
+      "size": 100444
     },
     {
       "path": "Data/World61/TileRock03.OZJ",
