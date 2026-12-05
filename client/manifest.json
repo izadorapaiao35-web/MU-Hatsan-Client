@@ -1,5 +1,5 @@
 {
-  "version": "1.5.4",
+  "version": "1.5.5",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -64231,8 +64231,8 @@
       "path": "Data/World61/TerrainLight.OZJ",
       "required": true,
       "critical": false,
-      "sha256": "fd32d2fe7531fdb3920f22a8c4559370cc44b8d21ad96fce42c79874cd9f0ebe",
-      "size": 19781
+      "sha256": "0ea1644bb5d3acacedf9ccd2c76e952c92460ff94f73b40fc4211e32f947aee1",
+      "size": 18123
     },
     {
       "path": "Data/World61/TileGrass01.OZJ",
