@@ -1,5 +1,5 @@
 {
-  "version": "1.3.5",
+  "version": "1.3.6",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -64119,7 +64119,7 @@
       "path": "Data/Item/Jewel94.bmd",
       "required": true,
       "critical": false,
-      "sha256": "4d8deee4e7a3bc2a03363eabe83c47215bc79499d4dd29136fa08c30dd39d69c",
+      "sha256": "1659fc9694ff1bd23e811e93015e654400b2aeb8af9a36ee5d3dfd587ac6863a",
       "size": 43216
     },
     {
