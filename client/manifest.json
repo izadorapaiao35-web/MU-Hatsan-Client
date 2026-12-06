@@ -1,5 +1,5 @@
 {
-  "version": "1.5.6",
+  "version": "1.5.7",
   "baseUrl": "https://raw.githubusercontent.com/izadorapaiao35-web/MU-Hatsan-Client/main/client/files",
   "files": [
     {
@@ -25959,7 +25959,7 @@
       "critical": false
     },
     {
-      "path": "Data/object34/object01_¿øº».bmd",
+      "path": "Data/object34/object01_\u00BF\u00F8\u00BA\u00BB.bmd",
       "sha256": "4526abbfc781d7a53d2494de9e096b9b88e41291f9cd9809993a0a9dc1a284d2",
       "size": 4389,
       "required": true,
@@ -55989,7 +55989,7 @@
       "critical": false
     },
     {
-      "path": "Data/Sound/sÀü»ç¹æ¾î.wav",
+      "path": "Data/Sound/s\u00C0\u00FC\u00BB\u00E7\u00B9\u00E6\u00BE\u00EE.wav",
       "sha256": "b2fc6aae80f27aae88562f1faea221b18d108a10a339df1cfbe9f21fa73e8bdc",
       "size": 192786,
       "required": true,
@@ -63088,15 +63088,15 @@
     },
     {
       "path": "main.lab",
-      "sha256": "d521150e7f7e8b04a233045d53e0ff2b349883b913038b4d8d5d30d4fd5ed795",
+      "sha256": "affef523e9972f1c2ded6f900bd3e71e59e1d69ff28a25dc432747b4b7e50038",
       "size": 57,
       "required": true,
       "critical": true
     },
     {
       "path": "MainLab.ini",
-      "sha256": "c33804ee166c1bd043cd8f3bf9663a106c31c52e666d5aff77f4e846df3358f1",
-      "size": 3075,
+      "sha256": "de4b4ed97d69e1107999109128ee0dd41f9c66b0dcb9f5583e8fcbd2f9bd9c04",
+      "size": 3077,
       "required": true,
       "critical": false
     },
@@ -63137,8 +63137,8 @@
     },
     {
       "path": "MUHATSAN_LAUNCHER.ini",
-      "sha256": "b5d6ae27ea6a946abdb90fa673d7e37eb1fab97582bcfe609c99a0d8d76c5852",
-      "size": 724,
+      "sha256": "55e41cb497fe6660546797ad6d3cb69fbbefb3a267a09f1a40cdcea16bd40717",
+      "size": 726,
       "required": true,
       "critical": true
     },
